@@ -1,0 +1,21 @@
+body {
+    background-color: #e69500;
+}
+
+a {
+    text-decoration: none;
+}
+
+.multi-line-border {
+    color: lightslategrey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-align: left;
+    border-left: 2px solid black;
+    display: inline;
+    box-decoration-break: clone;
+    line-height: 1.5;
+    padding-left: 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
