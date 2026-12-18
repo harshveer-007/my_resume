@@ -2,8 +2,35 @@ body {
     background-color: #e69500;
 }
 
+div {
+    border: 1px solid black; 
+    border-radius: 10px; 
+    background-color: #ffc350; 
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
 a {
+    color: lightslategrey;
     text-decoration: none;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-align: left;
+    border-left: 2px solid black;
+    padding-left: 15px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    font-weight: normal;
+}
+
+li {
+    font-size: x-large;
 }
 
 .multi-line-border {
