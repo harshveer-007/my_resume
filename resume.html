@@ -6,8 +6,27 @@
       <script src="https://kit.fontawesome.com/5a530e7557.js" crossorigin="anonymous"></script>
   </head>
   <body>
-    <div id="top">
-        <button><i class="fa-solid fa-bars"></i></button>
+    <!-- The overlay -->
+    <div id="myNav" class="overlay">
+      
+      <!-- Button to close the overlay navigation -->
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+
+      <!-- Overlay content -->
+      <div class="overlay-content">
+        <a href="#">Info</a>
+        <a href="#">Professional summary</a>
+        <a href="#">Technical skills</a>
+        <a href="#">Projects</a>
+        <a href="#">Education</a>
+        <a href="#">Relevant coursework</a>
+      </div>
+
+    </div>
+
+    <div id="top">  
+        <!-- Use any element to open/show the overlay navigation menu -->
+        <button onclick="openNav()"><i class="fa-solid fa-bars"></i></button>
     </div>
     <h1>Info: </h1>
     <div class="container">
@@ -91,5 +110,16 @@
         <a href="https://cs50.harvard.edu/web/">CS50X</a> — Introduction to Computer Science: Currently pursuing.
       </span>
     </div>
+    <script>
+      /* Open when someone clicks on the span element */
+      function openNav() {
+        document.getElementById("myNav").style.width = "30%";
+      }
+
+      /* Close when someone clicks on the "x" symbol inside the overlay */
+      function closeNav() {
+        document.getElementById("myNav").style.width = "0%";
+      }
+    </script>
   </body>
 </html>
