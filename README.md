@@ -5,4 +5,4 @@ Since I am learning html and css I tought of giving myself challenge projects. S
 
 Recently added an icon button. Still it does not funtion like a menu button. 
 Added what we call "Curtain Menu" and made that curatin menu responsive to my menu button. 
-Added some jump links.
+Added some jump links. Made them smoother~~
