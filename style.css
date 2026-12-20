@@ -2,7 +2,19 @@ body {
     background-color: #e69500;
 }
 
-div {
+button {
+    border-radius: 5px;
+    padding-top: 2px;
+    padding: 5px;
+    background-color: #ffc350;
+}
+
+#top {
+    border-bottom: 2px solid #694b00;
+    padding-bottom: 8px;
+}
+
+.container {
     border: 1px solid black; 
     border-radius: 10px; 
     background-color: #ffc350; 
@@ -46,3 +58,4 @@ li {
     margin-top: 10px;
     margin-left: 10px;
 }
+
