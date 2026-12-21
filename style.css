@@ -8,11 +8,6 @@ button {
     padding: 10px;
 }
 
-#top {
-    border-bottom: 2px solid black;
-    padding-bottom: 8px;
-}
-
 .container {
     border: 1px solid black; 
     border-radius: 10px;  
@@ -39,9 +34,33 @@ h2 {
     font-weight: normal;
 }
 
+
+
+
+.topbar {
+  list-style-type: none;
+  overflow: hidden;
+  border-bottom: 2px solid black;
+  padding-bottom: 8px;
+  padding-left: 0px;
+  position: sticky;
+  top: 10px;
+}
+
+.topbar li {
+  float: left;
+}
+
+.topbar li a:hover {
+  background-color: none;
+}
+
 li {
     font-size: large;
 }
+
+
+
 
 .multi-line-border {
     color: lightslategrey;
