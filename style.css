@@ -2,26 +2,20 @@ html {
     scroll-behavior: smooth;
 }
 
-body {
-    background-color: #e69500;
-}
-
 button {
     border-radius: 5px;
     padding-top: 2px;
     padding: 10px;
-    background-color: #ffc350;
 }
 
 #top {
-    border-bottom: 2px solid #694b00;
+    border-bottom: 2px solid black;
     padding-bottom: 8px;
 }
 
 .container {
     border: 1px solid black; 
-    border-radius: 10px; 
-    background-color: #ffc350; 
+    border-radius: 10px;  
     padding: 15px;
     margin-bottom: 10px;
 }
